@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Restaurante</title>
+    <!-- Ruta relativa para acceder a style.css desde la carpeta /paginas/ -->
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="main-header">
+        <div class="container header-flex">
+            <div class="logo">
+                <img src="/imagenesComida/food-and-restaurant.png" alt="logo">
+                <span class="nombre-restaurante">Mi Restaurant</span>
+            </div>
+            <nav class="main-nav">
+                <a href="/index.html"><img src="/imagenesComida/casa.png" width="20">Home</a>
+                <a href="/paginas/menu.html" class="active"><img src="/imagenesComida/menu.png" width="16">Menú</a>
+            
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contenido Principal del Menú -->
+    <main class="container">
+        <nav class="menu-navegacion" aria-label="Categorías del menú">
+            <button type="button" class="menu-nav-link" data-category="desayuno">Desayuno</button>
+            <button type="button" class="menu-nav-link active" data-category="comida">Comida</button>
+            
+            <button type="button" class="menu-nav-link" data-category="cena">Cena</button>
+        </nav>
+
+        
+        <!-- ===== SECCIÓN DESAYUNO ===== -->
+        <section id="desayuno" class="menu-seccion">
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="/imagenesComida/i30.webp" alt="Gorditas" class="platillo-img">
+                    <h3>Gorditas</h3>
+                    <p>Gorditas de maíz hechas a mano, rellenas de guisado a elegir.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$55</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i27.jpg" alt="Huaraches" class="platillo-img">
+                    <h3>Huaraches</h3>
+                    <p>Base alargada de maíz con frijoles, carne a la plancha y salsa.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$75</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i22.webp" alt="Fajitas de Pollo" class="platillo-img">
+                    <h3>Fajitas de Pollo</h3>
+                    <p>Tiras de pechuga de pollo salteadas con pimientos, cebolla y especias.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$95</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i21.jpg" alt="Caldo de Res" class="platillo-img">
+                    <h3>Caldo de Res</h3>
+                    <p>Tradicional caldo reconfortante con verduras frescas y elote.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$110</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ===== SECCIÓN COMIDA ===== -->
+        <section id="comida" class="menu-seccion">
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="/imagenesComida/i12.jpg" alt="Coctel de Camarón" class="platillo-img">
+                    <h3>Coctel de Camarón</h3>
+                    <p>Camarones frescos en salsa de tomate preparada con cilantro, cebolla y aguacate.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$130</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i15.jpg" alt="Pollo en Mole" class="platillo-img">
+                    <h3>Pollo en Mole</h3>
+                    <p>Pieza de pollo bañada en nuestro mole artesanal, servida con ajonjolí y arroz.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$115</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i16.jpg" alt="Frijoles con Carne" class="platillo-img">
+                    <h3>Frijoles con Carne</h3>
+                    <p>Frijoles de la olla guisados con trozos de carne de res especiada y totopos.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$90</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i23.jpg" alt="Brochetas de carne" class="platillo-img">
+                    <h3>Brochetas de carne</h3>
+                    <p>Brochetas asadas a la parrilla con carne de res, cebolla y pimientos frescos.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$120</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===== SECCIÓN CENA ===== -->
+        <section id="cena" class="menu-seccion">
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="/imagenesComida/i10.jpg" alt="Hamburguesa" class="platillo-img">
+                    <h3>Hamburguesa</h3>
+                    <p>Carne de res a la parrilla, queso derretido, lechuga y jitomate.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$105</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i11.jpg" alt="Tamal de Mole" class="platillo-img">
+                    <h3>Tamal de Mole</h3>
+                    <p>Masa suave de maíz rellena de pollo en mole rico en especias.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$40</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i13.jpg" alt="Tamal de Chipilín" class="platillo-img">
+                    <h3>Tamal de Chipilín</h3>
+                    <p>Tamal tradicional elaborado con hojas de chipilín y queso fresco.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$38</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="/imagenesComida/i9.jpg" alt="Garnachas" class="platillo-img">
+                    <h3>Garnachas</h3>
+                    <p>Pequeñas tortillas fritas con carne molida, repollo y salsa roja.</p>
+                    <div class="card-footer-platillo">
+                        <span class="precio">$75</span>
+                        <button class="btn-agregar"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Institucional -->
+    <footer class="main-footer">
+                <div class="container footer-grid">
+            <div class="footer-col col-direc">
+                <h4>Dirección</h4>
+                <p><img src="/imagenesComida/pasador-de-ubicacion.png" width="20"> Tuxtla Gutiérrez - Portillo Zaragoza Km 21+500<br>Suchiapa, Chiapas</p>
+                <p><img src="/imagenesComida/social.png" width="20"> info@upchiapas.edu.mx</p>
+                <p><img src="/imagenesComida/llamar.png" width="20"> 9638527412</p>
+            </div>
+
+            <div class="footer-col col-siguenos">
+                <h4>Síguenos</h4>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/share/1CXzHNmsDx/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook fa-2x"></i></a>
+                    <a href="https://www.instagram.com/upchiapas?igsh=MzJrNGNxem1tazh0" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+                </div>
+            </div>
+
+            
+        </div>
+    </footer>
+
+    <!-- MODAL DE CONFIRMACIÓN -->
+    <div class="modal-overlay" id="modalAgregar">
+        <div class="modal-content">
+            <i class="fas fa-check-circle modal-icono"></i>
+            <h3>¡Agregado al Pedido!</h3>
+            <p id="modalMensaje">El platillo se ha añadido a tu orden correctamente.</p>
+            <button class="btn-cerrar-modal">Aceptar</button>
+        </div>
+    </div>
+
+    <script src="../JS/javaS.js"></script>
+</body>
+</html>
